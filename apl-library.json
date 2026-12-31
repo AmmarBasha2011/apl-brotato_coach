@@ -1,0 +1,20 @@
+{
+  "name": "brotato_coach",
+  "package": "spudcoach",
+  "version": "1.0.0",
+  "title": "مكتبة brotato_coach للغة APL",
+  "description": "مكتبة brotato_coach للغة APL. كلمات عربية للغة APL تلف حزمة brotato_coach.",
+  "entry": "brotato_coach_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "spudcoach"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "brotato_coach"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-brotato_coach"
+}
